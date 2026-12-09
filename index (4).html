@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" w-tid="1">
+<head w-tid="3">
+  
+
+<link rel="stylesheet" href="https://api.websim.com/fonts.css?v=84379f05e03e74b72726ab292c9deb8ce9a81df9">
+<style class="websim-injected websim-ios-mobile-fix">
+/* iOS zoom prevention and overscroll behavior - injected by WebSim */
+html, body {
+  touch-action: pan-x pan-y;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+  overscroll-behavior-y: none;
+}
+input, textarea, select {
+  font-size: max(1rem, 16px) !important;
+}
+</style>
+<script class="websim-injected">__WEBSIM_DATA__={"home":false,"hostOrigin":"https://websim.com","apiOrigin":"https://api.websim.com","isTopLevelFrame":false,"project_id":"o4vbm7opl0pvo46q6bwb","preview":true,"activityCaptureMode":"on","route":{"type":"project","id":"o4vbm7opl0pvo46q6bwb"},"baseUrl":"https://websim.com/p/o4vbm7opl0pvo46q6bwb"}</script>
+<script class="websim-injected" src="https://api.websim.com/dist/index.js?v=84379f05e03e74b72726ab292c9deb8ce9a81df9"></script>
+<meta charset="utf-8" w-tid="5"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1" w-tid="7"/>
+  <meta name="theme-color" content="#070807" w-tid="9"/>
+  <title w-tid="11">TUBGWG</title>
+  <link rel="stylesheet" href="style.css" w-tid="13"/>
+</head>
+<body w-tid="15">
+  <main id="game" aria-label="TUBGWG horror game" w-tid="17">
+    <section id="title-screen" class="screen title-screen" w-tid="19">
+      <div class="title-copy" w-tid="21"><div class="eyebrow" w-tid="23">THE UNBLOCKED GAME WEBSITE GEM</div><h1 w-tid="25">TUBGWG</h1><p class="title-sub" w-tid="27">NIGHT SHIFT · 199X</p></div>
+      <div class="menu-actions" w-tid="29">
+        <button class="menu-button" data-action="normal" w-tid="31">NEW GAME</button>
+        <button class="menu-button locked" data-action="hard" id="hard-choice" w-tid="33">HARD MODE <span w-tid="35">LOCKED</span></button>
+        <button class="menu-button locked" data-action="tower" id="tower-choice" w-tid="37">THE TOWER <span w-tid="39">LOCKED</span></button>
+        <button class="menu-button locked" data-action="custom" id="custom-choice" w-tid="41">CUSTOM NIGHT <span w-tid="43">LOCKED</span></button>
+        <button class="menu-button" data-action="extras" w-tid="45">EXTRAS</button>
+      </div>
+      <div class="title-note" id="save-note" w-tid="47">Five nights. Keep the lights on.</div>
+    </section>
+
+    <section id="game-screen" class="screen hidden" w-tid="49">
+      <header class="hud" w-tid="51"><div w-tid="53"><span class="hud-mode" id="mode-label" w-tid="55">NORMAL</span><span class="hud-night" id="night-label" w-tid="57">NIGHT 1</span></div><div class="clock" id="clock" w-tid="59">12 AM</div><div class="tower-temp hidden" id="tower-temp" w-tid="61"><span w-tid="63">TEMP</span><b id="temp-value" w-tid="65">72°</b><div class="power-track" w-tid="67"><i id="temp-fill" w-tid="69"></i></div></div><div class="power" w-tid="71"><span id="power-label" w-tid="73">POWER</span><b id="power-value" w-tid="75">100%</b><div class="power-track" w-tid="77"><i id="power-fill" w-tid="79"></i></div><small id="usage-label" w-tid="81">USAGE <span id="usage" w-tid="83">▮</span></small></div></header>
+      <div class="stage" id="stage" w-tid="85">
+        <div class="scene" id="scene" w-tid="87"></div>
+        <img id="chirno-office-image" class="chirno-office-image hidden" src="The tower chirno in office render.png" alt="Chirno in the office" w-tid="89"/>
+        <div class="scene-shade" w-tid="91"></div>
+        <div id="status" class="status" w-tid="93"></div>
+        <div id="office-controls" class="office-controls" w-tid="95"></div>
+        <div id="camera-view" class="camera-view hidden" w-tid="97">
+          <div class="cam-header" w-tid="99"><span id="cam-name" w-tid="101">CAM 1 · BATHROOM</span><span class="rec" w-tid="103"><i w-tid="105"></i> LIVE</span></div>
+          <div class="cam-picture" id="cam-picture" w-tid="107"></div>
+          <div class="cam-label" id="cam-caption" w-tid="109"></div>
+          <button id="cam-close" class="close-cam" aria-label="Close cameras" w-tid="111">×</button>
+          <div class="camera-map" id="camera-map" w-tid="113"></div>
+        </div>
+        <div id="alert-layer" class="alert-layer hidden" w-tid="115"></div>
+        <div id="mask-overlay" class="mask-overlay hidden" w-tid="117"><img src="Mask.png" alt="Mask" w-tid="119"/><span w-tid="121">MASK ON</span></div>
+        <div id="jumpscare" class="jumpscare hidden" w-tid="123"><img id="scare-image" alt="Jumpscare" w-tid="125"/></div>
+        <div id="end-card" class="end-card hidden" w-tid="127"><div id="end-eyebrow" w-tid="129">NIGHT COMPLETE</div><h2 id="end-title" w-tid="131">6 AM</h2><p id="end-copy" w-tid="133"></p><button id="end-button" w-tid="135">CONTINUE</button></div>
+        <div class="controls-hint" id="controls-hint" w-tid="137">SPACE · CAMERAS <span w-tid="139">ESC · CLOSE</span></div>
+      </div>
+      <div class="bottom-bar" w-tid="141"><span id="room-label" w-tid="143">THE OFFICE</span><span id="tip" w-tid="145">Listen carefully.</span><button id="quit-button" w-tid="147">EXIT</button></div>
+    </section>
+
+    <section id="custom-screen" class="screen custom-screen hidden" w-tid="149">
+      <button class="back-button" data-action="back" w-tid="151">← BACK</button>
+      <div class="custom-panel" w-tid="153"><div class="eyebrow" w-tid="155">MAKE YOUR SHIFT</div><h2 w-tid="157">CUSTOM NIGHT</h2><div id="custom-config" w-tid="159"></div><button id="start-custom" class="menu-button" w-tid="161">START NIGHT</button><p w-tid="163">Choose the challenge. 12 AM to 6 AM.</p></div>
+    </section>
+
+    <section id="extras-screen" class="screen extras-screen hidden" w-tid="165">
+      <button class="back-button" data-action="back" w-tid="167">← BACK</button>
+      <div class="extras-content" w-tid="169">
+        <div class="eyebrow" w-tid="171">ARCHIVE</div><h2 w-tid="173">EXTRAS</h2>
+        <h3 w-tid="175">CHARACTER RENDERS</h3><div id="render-gallery" class="extras-gallery" w-tid="177"></div>
+        <h3 w-tid="179">JUMPSCARES</h3><div id="scare-gallery" class="extras-gallery scare-gallery" w-tid="181"></div>
+        <h3 w-tid="183">LOCATIONS</h3><div id="location-gallery" class="extras-gallery" w-tid="185"></div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="app.js" w-tid="187"></script>
+</body>
+</html>
